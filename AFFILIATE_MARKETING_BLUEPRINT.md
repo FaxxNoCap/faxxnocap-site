@@ -24,6 +24,7 @@ You recommend high-demand digital software, AI tools, online business platforms,
 - **Approval**: 100% Instant free account creation + instant access to affiliate links.
 - **Commission**: **50% – 75% per sale** (often $40 - $200 CAD per sale).
 - **Why it wins**: Immediate link generation right out of the box.
+- **Working signup URL**: `https://accounts.clickbank.com/master/makebank.html` (the old `marketplace/signup.htm` link no longer works)
 
 ---
 
